@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Deploy/update backend-mobile on OCI Oracle Linux.
 # Usage: bash deploy/deploy-mobile.sh
+# GitHub Actions deploy smoke test: 2026-06-17
 set -euo pipefail
 
 DEPLOY_DIR="$(cd "$(dirname "$0")" && pwd)"
